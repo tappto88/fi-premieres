@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:51:35+00:00",
+ "updated": "2026-11-30T16:18:31+00:00",
  "films": [
   {
    "title": "The Nightingale",
@@ -1011,17 +1011,6 @@
    "finnkino_date": null,
    "tmdb_date": null,
    "global_date": "2027-06-30",
-   "conflict": false
-  },
-  {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "url": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
-   "date": "2026-11-20",
-   "source": "TMDB",
-   "finnkino_date": null,
-   "tmdb_date": "2026-11-20",
-   "global_date": "2026-11-18",
    "conflict": false
   },
   {
