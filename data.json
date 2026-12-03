@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:17:22+00:00",
+ "updated": "2026-12-03T04:25:33+00:00",
  "films": [
   {
    "title": "The Nightingale",
@@ -53,7 +53,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": null,
+   "global_date": "2013-11-14",
    "conflict": false
   },
   {
@@ -581,7 +581,7 @@
    "source": "manual",
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": "2026-11-24",
+   "global_date": "2026-11-25",
    "conflict": false
   },
   {
