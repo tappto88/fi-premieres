@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:27:25+00:00",
+ "updated": "2026-12-08T16:02:29+00:00",
  "films": [
   {
    "title": "The Nightingale",
@@ -245,7 +245,7 @@
   },
   {
    "title": "Children of Blood and Bone",
-   "year": 2027,
+   "year": 2026,
    "url": "https://letterboxd.com/film/children-of-blood-and-bone/",
    "date": "2027-01-15",
    "source": "TMDB",
@@ -714,17 +714,6 @@
    "finnkino_date": null,
    "tmdb_date": "2026-11-27",
    "global_date": "2026-11-21",
-   "conflict": false
-  },
-  {
-   "title": "Little Fockers",
-   "year": 2010,
-   "url": "https://letterboxd.com/film/little-fockers/",
-   "date": null,
-   "source": null,
-   "finnkino_date": null,
-   "tmdb_date": null,
-   "global_date": "2010-12-21",
    "conflict": false
   },
   {
