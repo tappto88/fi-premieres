@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:02:29+00:00",
+ "updated": "2026-12-09T18:32:48+00:00",
  "films": [
   {
    "title": "The Nightingale",
@@ -357,10 +357,10 @@
    "title": "Behemoth!",
    "year": 2026,
    "url": "https://letterboxd.com/film/behemoth-2026/",
-   "date": null,
-   "source": null,
+   "date": "2027-01-08",
+   "source": "TMDB",
    "finnkino_date": null,
-   "tmdb_date": null,
+   "tmdb_date": "2027-01-08",
    "global_date": "2026-12-02",
    "conflict": false
   },
