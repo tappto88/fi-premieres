@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:32:48+00:00",
+ "updated": "2026-12-10T20:22:37+00:00",
  "films": [
   {
    "title": "The Nightingale",
@@ -251,7 +251,7 @@
    "source": "TMDB",
    "finnkino_date": null,
    "tmdb_date": "2027-01-15",
-   "global_date": "2027-01-14",
+   "global_date": "2027-01-13",
    "conflict": false
   },
   {
@@ -306,7 +306,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": null,
+   "global_date": "2027-04-08",
    "conflict": false
   },
   {
@@ -344,13 +344,13 @@
   },
   {
    "title": "Octet",
-   "year": null,
-   "url": "https://letterboxd.com/film/octet-1/",
+   "year": 2027,
+   "url": "https://letterboxd.com/film/octet/",
    "date": null,
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": null,
+   "global_date": "2027-01-21",
    "conflict": false
   },
   {
@@ -625,7 +625,7 @@
    "source": "TMDB",
    "finnkino_date": null,
    "tmdb_date": "2026-12-16",
-   "global_date": "2026-12-16",
+   "global_date": "2026-12-15",
    "conflict": false
   },
   {
@@ -703,17 +703,6 @@
    "finnkino_date": null,
    "tmdb_date": "2010-10-22",
    "global_date": "2010-10-01",
-   "conflict": false
-  },
-  {
-   "title": "Focker In-Law",
-   "year": 2026,
-   "url": "https://letterboxd.com/film/focker-in-law/",
-   "date": "2026-11-27",
-   "source": "TMDB",
-   "finnkino_date": null,
-   "tmdb_date": "2026-11-27",
-   "global_date": "2026-11-21",
    "conflict": false
   },
   {
