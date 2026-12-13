@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:15:13+00:00",
+ "updated": "2026-12-13T19:35:55+00:00",
  "films": [
   {
    "title": "The Nightingale",
@@ -207,7 +207,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": "1996-05-02",
+   "global_date": "2027-02-19",
    "conflict": false
   },
   {
@@ -916,7 +916,7 @@
   },
   {
    "title": "Ice Age: Boiling Point",
-   "year": 2027,
+   "year": 2026,
    "url": "https://letterboxd.com/film/ice-age-boiling-point/",
    "date": "2027-02-26",
    "source": "manual",
