@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T19:35:55+00:00",
+ "updated": "2026-12-14T21:46:11+00:00",
  "films": [
+  {
+   "title": "The Prestige",
+   "year": 2006,
+   "url": "https://letterboxd.com/film/the-prestige/",
+   "date": "2007-01-05",
+   "source": "TMDB",
+   "finnkino_date": null,
+   "tmdb_date": "2007-01-05",
+   "global_date": "2006-10-19",
+   "conflict": false
+  },
   {
    "title": "The Nightingale",
    "year": 2027,
@@ -350,7 +361,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": "2027-01-21",
+   "global_date": "2027-01-23",
    "conflict": false
   },
   {
@@ -916,7 +927,7 @@
   },
   {
    "title": "Ice Age: Boiling Point",
-   "year": 2026,
+   "year": 2027,
    "url": "https://letterboxd.com/film/ice-age-boiling-point/",
    "date": "2027-02-26",
    "source": "manual",
