@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:46:11+00:00",
+ "updated": "2026-12-16T00:48:54+00:00",
  "films": [
   {
    "title": "The Prestige",
@@ -295,7 +295,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": "2026-12-25",
+   "global_date": "2026-12-15",
    "conflict": false
   },
   {
@@ -636,7 +636,7 @@
    "source": "TMDB",
    "finnkino_date": null,
    "tmdb_date": "2026-12-16",
-   "global_date": "2026-12-15",
+   "global_date": "2026-12-16",
    "conflict": false
   },
   {
@@ -769,17 +769,6 @@
    "finnkino_date": null,
    "tmdb_date": null,
    "global_date": "2005-01-13",
-   "conflict": false
-  },
-  {
-   "title": "Dune: Part Three",
-   "year": 2026,
-   "url": "https://letterboxd.com/film/dune-part-three/",
-   "date": "2026-12-18",
-   "source": "TMDB",
-   "finnkino_date": null,
-   "tmdb_date": "2026-12-18",
-   "global_date": "2026-12-15",
    "conflict": false
   },
   {
