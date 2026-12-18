@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:18:59+00:00",
+ "updated": "2026-12-18T10:51:35+00:00",
  "films": [
   {
    "title": "Not Alone",
@@ -438,7 +438,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": null,
+   "global_date": "2017-01-01",
    "conflict": false
   },
   {
@@ -615,17 +615,6 @@
    "finnkino_date": null,
    "tmdb_date": null,
    "global_date": "2027-11-24",
-   "conflict": false
-  },
-  {
-   "title": "Cruella 2",
-   "year": null,
-   "url": "https://letterboxd.com/film/cruella-2/",
-   "date": null,
-   "source": null,
-   "finnkino_date": null,
-   "tmdb_date": null,
-   "global_date": null,
    "conflict": false
   },
   {
