@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:51:35+00:00",
+ "updated": "2026-12-19T10:23:13+00:00",
  "films": [
   {
    "title": "Not Alone",
@@ -75,7 +75,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": null,
+   "global_date": "2013-11-14",
    "conflict": false
   },
   {
