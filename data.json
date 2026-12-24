@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:54:06+00:00",
+ "updated": "2026-12-24T11:59:32+00:00",
  "films": [
   {
    "title": "Naughty",
@@ -614,7 +614,7 @@
    "source": "manual",
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": "2026-11-25",
+   "global_date": "2026-11-24",
    "conflict": false
   },
   {
