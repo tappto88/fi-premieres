@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T13:45:20+00:00",
+ "updated": "2026-12-29T13:11:06+00:00",
  "films": [
+  {
+   "title": "La det swinge",
+   "year": 2027,
+   "url": "https://letterboxd.com/film/la-det-swinge/",
+   "date": null,
+   "source": null,
+   "finnkino_date": null,
+   "tmdb_date": null,
+   "global_date": "2027-11-12",
+   "conflict": false
+  },
   {
    "title": "Naughty",
    "year": 2027,
