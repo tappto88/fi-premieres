@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:22:53+00:00",
+ "updated": "2026-12-31T12:46:24+00:00",
  "films": [
   {
    "title": "Twinless",
@@ -791,17 +791,6 @@
    "finnkino_date": null,
    "tmdb_date": null,
    "global_date": "2005-01-13",
-   "conflict": false
-  },
-  {
-   "title": "Cola Wars",
-   "year": null,
-   "url": "https://letterboxd.com/film/cola-wars-1/",
-   "date": null,
-   "source": null,
-   "finnkino_date": null,
-   "tmdb_date": null,
-   "global_date": "2019-08-18",
    "conflict": false
   },
   {
