@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:16:41+00:00",
+ "updated": "2027-01-02T11:49:20+00:00",
  "films": [
   {
    "title": "Twinless",
@@ -1175,7 +1175,7 @@
    "source": null,
    "finnkino_date": null,
    "tmdb_date": null,
-   "global_date": "2025-12-04",
+   "global_date": null,
    "conflict": false
   },
   {
